@@ -1,0 +1,31 @@
+import 'package:flutter/material.dart';
+
+//task 1 
+class Product {
+  const Product({
+    required this.id,
+    required this.name,
+    required this.price,
+    required this.category,
+    required this.imagePath,
+    required this.description,
+  });
+  final int id;
+  final String name;
+  final double price;
+  final String category;
+  final String imagePath;
+  final String description;
+}
+// task 1 ===data input===
+const List<Product> sampleProducts = [
+  Product(id:1, name: 'Espresso', price: 90, category: 'Coffee', imagePath: 'https://images8.alphacoders.com/134/thumb-1920-1341444.png', description: 'Strong, concentratedshot of coffee with a rich crema.'),
+  Product(id:2, name: 'Cafe Latte', price: 110, category: 'Coffee', imagePath: 'https://tse3.mm.bing.net/th/id/OIP.6Lb2xzBM3B6maFHPDwhw5AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3', description: 'Smooth esperesso balanced with steamed milk and light foam.'),
+  Product(id:3, name: 'Cappucino', price: 105, category: 'Coffee', imagePath: 'https://i.pinimg.com/736x/3a/6b/f6/3a6bf6ff2086c66800822c217abcc867.jpg', description: 'Equal parts of espresso, steamed milk, and thick foam.'),
+  Product(id:4, name: 'Matcha Latte', price: 145, category: 'Tea', imagePath: 'https://i.pinimg.com/736x/d7/5d/2c/d75d2c98d4c1aa7fdda48e9709e11b35.jpg', description: 'Ceremonial-style matcha.'),
+  Product(id:5, name: 'Cafe Latte', price: 110, category: 'Coffee', imagePath: 'https://tse3.mm.bing.net/th/id/OIP.6Lb2xzBM3B6maFHPDwhw5AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3', description: 'Smooth esperesso balanced with steamed milk and light foam.'),
+  Product(id:6, name: 'Cafe Latte', price: 110, category: 'Coffee', imagePath: 'https://tse3.mm.bing.net/th/id/OIP.6Lb2xzBM3B6maFHPDwhw5AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3', description: 'Smooth esperesso balanced with steamed milk and light foam.'),
+  Product(id:7, name: 'Cafe Latte', price: 110, category: 'Coffee', imagePath: 'https://tse3.mm.bing.net/th/id/OIP.6Lb2xzBM3B6maFHPDwhw5AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3', description: 'Smooth esperesso balanced with steamed milk and light foam.'),
+  Product(id:8, name: 'Cafe Latte', price: 110, category: 'Coffee', imagePath: 'https://tse3.mm.bing.net/th/id/OIP.6Lb2xzBM3B6maFHPDwhw5AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3', description: 'Smooth esperesso balanced with steamed milk and light foam.'),
+  
+]
